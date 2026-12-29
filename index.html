@@ -1,28 +1,195 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Learn with Zuniko</title>
-<link rel="stylesheet" href="style.css"></head><body><main>
-<h1>Learn with Zuniko</h1>
-<p>Daily math &amp; chemistry challenges, mini-games and quick quizzes, from the Zuniko learning apps.</p>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Zuniko: math, physics and chemistry apps for Android and iPhone</title>
+<meta name="description" content="Zuniko learning apps for math, physics and chemistry, on Google Play and the App Store: no ads, no subscriptions. Our free game, Spark Climbers, is coming soon.">
+<meta name="theme-color" content="#0b1230">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Zuniko">
+<meta property="og:title" content="Zuniko: math, physics and chemistry apps for Android and iPhone">
+<meta property="og:description" content="Zuniko learning apps for math, physics and chemistry, on Google Play and the App Store: no ads, no subscriptions. Our free game, Spark Climbers, is coming soon.">
+<meta property="og:url" content="https://djaghah.github.io/zuniko-pages/">
+<meta property="og:image" content="https://djaghah.github.io/zuniko-pages/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Cosmo the owl, Galileo the hedgehog, Iris the chameleon and Lucky the dog climb wooden steps toward a glowing lantern.">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="ro_RO">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://djaghah.github.io/zuniko-pages/">
+<link rel="icon" href="img/favicon.png" type="image/png">
+<link rel="preload" href="font/baloo2-800-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="pagina.css">
+<script src="config.js" defer></script>
+<script src="i18n.js" defer></script>
+<script src="app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#apps" data-t="skip">Skip to the apps</a>
+<header class="top">
+  <span class="brand">Zuniko</span>
+  <a class="tag" href="#apps" data-t="brand.tag">Math, physics and chemistry apps for students, on Google Play and the App Store</a>
+  <div class="lang" role="group" aria-label="Language" data-t-aria-label="lang.label" hidden>
+    <button type="button" data-lang="en" lang="en" aria-pressed="true"><span aria-hidden="true">EN</span><span class="sr">English</span></button>
+    <button type="button" data-lang="ro" lang="ro" aria-pressed="false"><span aria-hidden="true">RO</span><span class="sr">Română</span></button>
+  </div>
+</header>
+<main>
+  <section class="hero" id="spark" aria-labelledby="spark-name">
+    <picture>
+      <source media="(min-width: 800px)" srcset="img/erou-1400.webp" width="1400" height="933">
+      <img src="img/erou-780.webp" width="780" height="520" alt="Cosmo the owl, Galileo the hedgehog, Iris the chameleon and Lucky the dog climb wooden steps toward a glowing lantern." data-t-alt="hero.alt" fetchpriority="high">
+    </picture>
+    <div class="hero-text">
+      <h1 id="spark-name">Spark Climbers</h1>
+      <div class="hero-more">
+        <p class="soon" data-t="hero.soon">Our new game: coming soon, free</p>
+        <p class="story" data-t="hero.text">The Great Lantern has gone dark. Four friends climb 60 levels through 6 worlds to light it again.</p>
+        <p class="follow"><a class="yt" href="https://www.youtube.com/@learnwithzuniko" data-t="hero.yt">Follow on YouTube</a> <a class="tt" href="https://www.tiktok.com/@learnwithzuniko" data-t="hero.tt">TikTok</a></p>
+        <p class="note" data-t="hero.note">Not in the stores yet. The link will be here.</p>
+      </div>
+    </div>
+  </section>
 
-<h2>Watch</h2>
-<ul class="links">
-<li><a href="https://www.youtube.com/@learnwithzuniko">YouTube</a></li>
-<li><a href="https://www.instagram.com/learnwithzuniko/">Instagram</a></li>
-<li><a href="https://www.facebook.com/learnwithzuniko">Facebook</a></li>
-<li><a href="https://www.tiktok.com/@learnwithzuniko">TikTok</a></li>
-</ul>
+  <nav class="dock" aria-labelledby="dock-title">
+    <p id="dock-title" data-t="dock.title">Zuniko learning apps, on Google Play and the App Store (paid)</p>
+    <ul>
+      <li><a data-app="math" data-dock href="#math"><img src="img/math.webp" width="168" height="168" alt=""><strong data-t="math.short">Math</strong> <span class="go" data-t="dock.see">See app</span></a></li>
+      <li><a data-app="physics" data-dock href="#physics"><img src="img/physics.webp" width="168" height="168" alt=""><strong data-t="physics.short">Physics</strong> <span class="go" data-t="dock.see">See app</span></a></li>
+      <li><a data-app="chemistry" data-dock href="#chemistry"><img src="img/chemistry.webp" width="168" height="168" alt=""><strong data-t="chemistry.short">Chemistry</strong> <span class="go" data-t="dock.see">See app</span></a></li>
+    </ul>
+  </nav>
 
-<h2>The apps</h2>
-<ul>
-<li><strong>Zuniko – Math</strong>: math practice for grades 1–8 (exercises, theory and mini-games). Coming soon on Google Play.</li>
-<li><strong>Zuniko – Chemistry</strong>: chemistry for grades 7–12. Coming soon on Google Play.</li>
-</ul>
+  <section class="apps" id="apps" aria-labelledby="apps-title">
+    <div class="apps-head">
+      <h2 id="apps-title" data-t="apps.title">Our learning apps</h2>
+      <p data-t="apps.lead">Cosmo helps with math, Galileo with physics and Iris with chemistry.</p>
+    </div>
+    <div class="worlds">
+      <article class="world math" id="math" aria-labelledby="math-name">
+        <div class="scene">
+          <img class="climber" src="img/cosmo.webp" width="211" height="172" alt="">
+          <span class="lantern"><img src="img/felinar-stins.webp" width="96" height="159" alt=""><img class="lit" src="img/felinar-aprins.webp" width="96" height="159" alt=""></span>
+        </div>
+        <div class="ledge"></div>
+        <div class="body">
+          <div class="who"><img src="img/math.webp" width="168" height="168" alt=""><div><h3 id="math-name" data-t="math.name">Zuniko – Math</h3><p class="grades" data-t="math.grades">Grades 1–8</p></div></div>
+          <p data-t="math.text">Almost 5,000 exercises across a map of worlds, with hints and step-by-step solutions.</p>
+          <p class="warn" data-t="eu.warn">It looks like you’re in the EU. The iPhone version isn’t on the App Store in EU countries yet. The Android version is on Google Play.</p>
+          <div class="stores">
+            <a class="store play" data-app="math" data-store="play" href="https://play.google.com/store/apps/details?id=ro.maten.app"><span class="sr" data-t="math.name">Zuniko – Math</span> <small data-t="store.android">Android</small> <b>Google Play</b></a>
+            <a class="store ios" data-app="math" data-store="ios" href="https://apps.apple.com/app/id6834320398"><span class="sr" data-t="math.name">Zuniko – Math</span> <small data-t="store.iphone">iPhone</small> <b>App Store</b></a>
+          </div>
+          <p class="note" data-t="eu.note">App Store: not available in EU countries yet. Google Play: available in the EU too.</p>
+          <p class="price" data-t="math.price">For parents: about $1, paid once.</p>
+        </div>
+      </article>
+      <article class="world physics" id="physics" aria-labelledby="physics-name">
+        <div class="scene">
+          <img class="climber" src="img/galileo.webp" width="191" height="193" alt="">
+          <span class="lantern"><img src="img/felinar-stins.webp" width="96" height="159" alt=""><img class="lit" src="img/felinar-aprins.webp" width="96" height="159" alt=""></span>
+        </div>
+        <div class="ledge"></div>
+        <div class="body">
+          <div class="who"><img src="img/physics.webp" width="168" height="168" alt=""><div><h3 id="physics-name" data-t="physics.name">Zuniko – Physics</h3><p class="grades" data-t="physics.grades">Grades 6–12</p></div></div>
+          <p data-t="physics.text">Light up a city, building by building. New exercises every time, each with a hint and a worked solution.</p>
+          <p class="warn" data-t="eu.warn">It looks like you’re in the EU. The iPhone version isn’t on the App Store in EU countries yet. The Android version is on Google Play.</p>
+          <div class="stores">
+            <a class="store play" data-app="physics" data-store="play" href="https://play.google.com/store/apps/details?id=app.djaghah.fizica"><span class="sr" data-t="physics.name">Zuniko – Physics</span> <small data-t="store.android">Android</small> <b>Google Play</b></a>
+            <a class="store ios" data-app="physics" data-store="ios" href="https://apps.apple.com/app/id6835053856"><span class="sr" data-t="physics.name">Zuniko – Physics</span> <small data-t="store.iphone">iPhone</small> <b>App Store</b></a>
+          </div>
+          <p class="note" data-t="eu.note">App Store: not available in EU countries yet. Google Play: available in the EU too.</p>
+          <p class="price" data-t="physics.price">For parents: about $1.70 on Google Play, $1 on the App Store, paid once.</p>
+        </div>
+      </article>
+      <article class="world chemistry" id="chemistry" aria-labelledby="chemistry-name">
+        <div class="scene">
+          <img class="climber" src="img/iris.webp" width="134" height="155" alt="">
+          <span class="lantern"><img src="img/felinar-stins.webp" width="96" height="159" alt=""><img class="lit" src="img/felinar-aprins.webp" width="96" height="159" alt=""></span>
+        </div>
+        <div class="ledge"></div>
+        <div class="body">
+          <div class="who"><img src="img/chemistry.webp" width="168" height="168" alt=""><div><h3 id="chemistry-name" data-t="chemistry.name">Zuniko – Chemistry</h3><p class="grades" data-t="chemistry.grades">Grades 7–12</p></div></div>
+          <p data-t="chemistry.text">Climb the Alchemist’s Tower: over 5,500 exercises, short lessons, mini-games and the full periodic table.</p>
+          <p class="warn" data-t="eu.warn">It looks like you’re in the EU. The iPhone version isn’t on the App Store in EU countries yet. The Android version is on Google Play.</p>
+          <div class="stores">
+            <a class="store play" data-app="chemistry" data-store="play" href="https://play.google.com/store/apps/details?id=ro.djaghah.chimie"><span class="sr" data-t="chemistry.name">Zuniko – Chemistry</span> <small data-t="store.android">Android</small> <b>Google Play</b></a>
+            <a class="store ios" data-app="chemistry" data-store="ios" href="https://apps.apple.com/app/id6834739947"><span class="sr" data-t="chemistry.name">Zuniko – Chemistry</span> <small data-t="store.iphone">iPhone</small> <b>App Store</b></a>
+          </div>
+          <p class="note" data-t="eu.note">App Store: not available in EU countries yet. Google Play: available in the EU too.</p>
+          <p class="price" data-t="chemistry.price">For parents: about $1, paid once.</p>
+        </div>
+      </article>
+    </div>
+  </section>
 
-<h2>Legal</h2>
-<ul class="links">
-<li><a href="terms.html">Terms of Service</a></li>
-<li><a href="privacy.html">Privacy Policy</a></li>
-</ul>
-<p class="muted">Contact: <a href="mailto:zuniko1978@gmail.com">zuniko1978@gmail.com</a></p>
-</main></body></html>
+  <section class="parents" id="parents" aria-labelledby="parents-title">
+    <div class="in">
+      <div>
+        <h2 id="parents-title" data-t="parents.title">For parents</h2>
+        <p class="lead" data-t="parents.lead">Math, Physics and Chemistry cost between $1 and $2 each, paid once. The store shows the exact price in your country.</p>
+        <ul class="facts">
+          <li data-t="parents.ads">No ads</li>
+          <li data-t="parents.iap">No subscriptions or in-app purchases</li>
+          <li data-t="parents.data">No account and no data collected</li>
+          <li data-t="parents.offline">Work without internet</li>
+          <li data-t="parents.langs">8 languages, including English and Romanian</li>
+          <li data-t="parents.curriculum">Exercises follow the Romanian school curriculum</li>
+        </ul>
+      </div>
+      <div class="where">
+        <h3 data-t="where.title">Where you can get them</h3>
+        <p data-t="where.play">Google Play: most countries, including the EU. Not in Brazil or Japan.</p>
+        <p data-t="where.ios">App Store: not in the EU yet, because Apple is still verifying our account. Also not in Brazil, Japan, mainland China and a few other countries.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="game" id="game" aria-labelledby="game-title">
+    <div class="in">
+      <h2 id="game-title" data-t="game.title">Inside Spark Climbers</h2>
+      <p class="lead" data-t="game.lead">No quiz questions: the science is in the machines you climb.</p>
+      <ul class="shots" tabindex="0" aria-labelledby="game-title">
+        <li><figure><img src="img/joc-lucky.webp" width="560" height="315" alt="" loading="lazy"><figcaption data-t="game.lucky">Lucky has just untangled a ball of yarn.</figcaption></figure></li>
+        <li><figure><img src="img/joc-cosmo.webp" width="560" height="315" alt="" loading="lazy"><figcaption data-t="game.cosmo">Cosmo builds a bridge out of fractions.</figcaption></figure></li>
+        <li><figure><img src="img/joc-galileo.webp" width="560" height="315" alt="" loading="lazy"><figcaption data-t="game.galileo">Galileo guides the light with mirrors.</figcaption></figure></li>
+        <li><figure><img src="img/joc-iris.webp" width="560" height="315" alt="" loading="lazy"><figcaption data-t="game.iris">Iris swings from ring to ring by her tail.</figcaption></figure></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="channels" id="channels" aria-labelledby="channels-title">
+    <div class="in">
+      <h2 id="channels-title" data-t="chan.title">Watch and follow</h2>
+      <p class="lead" data-t="chan.lead">Find us as @learnwithzuniko. Most videos are in English.</p>
+      <div class="chans">
+        <a class="chan yt" href="https://www.youtube.com/@learnwithzuniko"><svg viewBox="0 0 48 48" width="56" height="56" aria-hidden="true"><path d="M19 14.5v19L35 24z"/></svg><span><b>YouTube</b><small>@learnwithzuniko</small><span class="what" data-t="chan.yt">Spark Climbers levels, short math, physics and chemistry challenges, and longer videos from the apps.</span></span></a>
+        <a class="chan tt" href="https://www.tiktok.com/@learnwithzuniko"><svg viewBox="0 0 48 48" width="56" height="56" aria-hidden="true"><path fill-rule="evenodd" d="M17 8h14a4 4 0 0 1 4 4v24a4 4 0 0 1-4 4H17a4 4 0 0 1-4-4V12a4 4 0 0 1 4-4zm0 4v24h14V12zm4 6v12l8-6z"/></svg><span><b>TikTok</b><small>@learnwithzuniko</small><span class="what" data-t="chan.tt">One level or one question at a time, in short videos.</span></span></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="maps" id="maps" aria-labelledby="maps-title">
+    <div class="in">
+      <h2 id="maps-title" data-t="maps.title">Also from Zuniko</h2>
+      <div class="maps-row">
+        <img src="img/maps.webp" width="168" height="168" alt="" loading="lazy">
+        <div>
+          <h3 data-t="maps.name">Zuniko – Maps</h3>
+          <p data-t="maps.text">Your own maps, with pins, land and tracks. Not a learning app. English only, $1.99. App Store only for now, and not in the EU yet.</p>
+        </div>
+        <a class="store ios" data-app="maps" data-store="ios" href="https://apps.apple.com/app/id6841886863"><span class="sr" data-t="maps.name">Zuniko – Maps</span> <small data-t="store.iphone">iPhone</small> <b>App Store</b></a>
+      </div>
+    </div>
+  </section>
+</main>
+<footer>
+  <p><span data-t="foot.contact">Contact</span>: <a href="mailto:zuniko1978@gmail.com">zuniko1978@gmail.com</a></p>
+  <p class="legal"><span data-t="foot.privacy">Privacy policies</span>: <a href="../mateen-problems/privacy-policy.html" data-t="math.short">Math</a> <a href="../fizica-content/privacy-policy.html" data-t="physics.short">Physics</a> <a href="../chimie-content/privacy-policy.html" data-t="chemistry.short">Chemistry</a> <a href="../harti-content/privacy-policy.html">Maps</a> <a href="spark-climbers-privacy.html">Spark Climbers</a></p>
+  <p class="legal"><span data-t="foot.tools">Our internal TikTok stats tool</span>: <a href="terms.html" data-t="foot.terms">Terms</a> <a href="privacy.html" data-t="foot.policy">Privacy</a></p>
+  <p class="fine"><span data-t="foot.cookies">This page uses no cookies.</span> <span data-t="foot.marks">Google Play is a trademark of Google LLC. App Store is a trademark of Apple Inc.</span></p>
+</footer>
+</body>
+</html>
