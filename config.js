@@ -5,7 +5,7 @@
       math: { play: "ro.maten.app", ios: "6834320398" },
       physics: { play: "app.djaghah.fizica", ios: "6835053856" },
       chemistry: { play: "ro.djaghah.chimie", ios: "6834739947" },
-      maps: { play: null, ios: "6841886863" },
+      maps: { play: "ro.zuniko.maps", ios: "6841886863" },
       spark: { play: null, ios: null }
     },
     site: "https://djaghah.github.io/zuniko-pages/",
