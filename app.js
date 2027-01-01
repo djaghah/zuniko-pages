@@ -2,7 +2,7 @@
   "use strict";
   var node = typeof module !== "undefined" && module.exports;
   var C = node ? require("./config.js") : root.ZUNIKO_CONFIG, T = node ? require("./i18n.js") : root.ZUNIKO_TEXTS;
-  var KEYS = ["utm_source", "utm_medium", "utm_campaign", "utm_content"], APPS = ["math", "physics", "chemistry"];
+  var KEYS = ["utm_source", "utm_medium", "utm_campaign", "utm_content"], APPS = ["spark", "math", "physics", "chemistry", "maps"];
   var SHORT = { tt: { utm_source: "tiktok", utm_medium: "social" }, yt: { utm_source: "youtube", utm_medium: "social" }, bio: { utm_source: "tiktok", utm_medium: "bio" } };
   function clean(v) { return String(v == null ? "" : v).toLowerCase().replace(/[^a-z0-9._-]/g, "").slice(0, 40); }
   function source(search) {
@@ -46,24 +46,28 @@
   $("a[data-store]").forEach(function (a) { var u = a.dataset.store === "play" ? playUrl(a.dataset.app, src) : iosUrl(a.dataset.app, src); if (u) a.href = u; });
   if (os === "ios") $(".world .stores").forEach(function (e) { e.insertBefore(e.querySelector(".ios"), e.firstChild); });
   var direct = os === "android" ? "play" : os === "ios" && !iosEU ? "ios" : null;
-  if (direct) $("a[data-dock]").forEach(function (a) {
-    a.href = direct === "play" ? playUrl(a.dataset.app, src) : iosUrl(a.dataset.app, src); a.dataset.store = direct;
-    var go = a.querySelector(".go"); go.removeAttribute("data-t"); go.textContent = direct === "play" ? "Google Play" : "App Store";
+  if (direct) $("a[data-go]").forEach(function (a) {
+    var u = direct === "play" ? playUrl(a.dataset.app, src) : iosUrl(a.dataset.app, src); if (!u) return;
+    a.href = u; a.dataset.store = direct; a.textContent = direct === "play" ? "Google Play" : "App Store"; a.hidden = false;
   });
-  function say(l) {
+  function say(l, chosen) {
     var t = T[l]; lang = l; h.lang = l; d.title = t["meta.title"];
     d.querySelector('meta[name="description"]').content = t["meta.desc"];
     $("[data-t]").forEach(function (e) { e.textContent = t[e.dataset.t]; });
     $("[data-t-alt]").forEach(function (e) { e.alt = t[e.getAttribute("data-t-alt")]; });
     $("[data-t-aria-label]").forEach(function (e) { e.setAttribute("aria-label", t[e.getAttribute("data-t-aria-label")]); });
     $("[data-lang]").forEach(function (b) { b.setAttribute("aria-pressed", String(b.dataset.lang === l)); });
+    $("a[data-game]").forEach(function (a) { a.href = chosen ? "play/?lang=" + l : "play/"; });
   }
-  say(pickLang(url.searchParams.get("lang"), saved, (n.languages && n.languages[0]) || n.language));
+  say(pickLang(url.searchParams.get("lang"), saved, (n.languages && n.languages[0]) || n.language), !!(url.searchParams.get("lang") || saved));
   $(".lang").forEach(function (e) { e.hidden = false; });
   $("[data-lang]").forEach(function (b) {
     b.addEventListener("click", function () {
-      say(b.dataset.lang);
-      try { root.localStorage.setItem("zuniko-lang", lang); } catch (e) {}
+      say(b.dataset.lang, true);
+      try {
+        root.localStorage.setItem("zuniko-lang", lang);
+        var game = JSON.parse(root.localStorage.getItem("zuniko-spark-5") || "null"); if (game && game.lang) { game.lang = ""; root.localStorage.setItem("zuniko-spark-5", JSON.stringify(game)); }
+      } catch (e) {}
       if (url.searchParams.has("lang")) { url.searchParams.set("lang", lang); try { root.history.replaceState(null, "", url.href); } catch (e) {} }
     });
   });
