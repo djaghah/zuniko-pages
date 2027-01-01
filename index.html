@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Zuniko: math, physics and chemistry apps, a climbing game and maps</title>
-<meta name="description" content="Play the first 5 levels of Spark Climbers free in your browser. Zuniko makes learning apps for math, physics and chemistry, and a map app. Follow us on TikTok and YouTube.">
+<meta name="description" content="Play the first 5 levels of Spark Climbers free in your browser. Zuniko makes learning apps for math, physics and chemistry, and a map app that turns a walk into a memory book. Follow us on TikTok and YouTube.">
 <meta name="theme-color" content="#0b1230">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Zuniko">
 <meta property="og:title" content="Zuniko: math, physics and chemistry apps, a climbing game and maps">
-<meta property="og:description" content="Play the first 5 levels of Spark Climbers free in your browser. Zuniko makes learning apps for math, physics and chemistry, and a map app. Follow us on TikTok and YouTube.">
+<meta property="og:description" content="Play the first 5 levels of Spark Climbers free in your browser. Zuniko makes learning apps for math, physics and chemistry, and a map app that turns a walk into a memory book. Follow us on TikTok and YouTube.">
 <meta property="og:url" content="https://djaghah.github.io/zuniko-pages/">
 <meta property="og:image" content="https://djaghah.github.io/zuniko-pages/img/og.jpg">
 <meta property="og:image:width" content="1200">
@@ -57,7 +57,7 @@
       <li class="app-math"><a class="row" href="#math"><img src="img/math.webp" width="168" height="168" alt=""><span class="txt"><strong data-t="math.short">Math</strong> <span class="what" data-t="math.grades">Grades 1–8</span> <span class="state" data-t="state.both">Android and iPhone</span></span></a><a class="go" data-app="math" data-go href="#math" hidden></a></li>
       <li class="app-physics"><a class="row" href="#physics"><img src="img/physics.webp" width="168" height="168" alt=""><span class="txt"><strong data-t="physics.short">Physics</strong> <span class="what" data-t="physics.grades">Grades 6–12</span> <span class="state" data-t="state.both">Android and iPhone</span></span></a><a class="go" data-app="physics" data-go href="#physics" hidden></a></li>
       <li class="app-chemistry"><a class="row" href="#chemistry"><img src="img/chemistry.webp" width="168" height="168" alt=""><span class="txt"><strong data-t="chemistry.short">Chemistry</strong> <span class="what" data-t="chemistry.grades">Grades 7–12</span> <span class="state" data-t="state.both">Android and iPhone</span></span></a><a class="go" data-app="chemistry" data-go href="#chemistry" hidden></a></li>
-      <li class="app-maps"><a class="row" href="#maps"><img src="img/maps.webp" width="168" height="168" alt=""><span class="txt"><strong data-t="maps.short">Maps</strong> <span class="what" data-t="suite.maps">Your own maps, with pins and tracks</span> <span class="state" data-t="state.both">Android and iPhone</span></span></a><a class="go" data-app="maps" data-go href="#maps" hidden></a></li>
+      <li class="app-maps"><a class="row" href="#maps"><img src="img/maps.webp" width="168" height="168" alt=""><span class="txt"><strong data-t="maps.short">Maps</strong> <span class="what" data-t="suite.maps">Turn a walk into a memory book</span> <span class="state" data-t="state.both">Android and iPhone</span></span></a><a class="go" data-app="maps" data-go href="#maps" hidden></a></li>
     </ul>
   </nav>
 
@@ -166,15 +166,22 @@
 
   <section class="maps" id="maps" aria-labelledby="maps-name">
     <div class="in">
-      <div class="maps-text">
+      <div class="album-text">
         <div class="who"><img src="img/maps.webp" width="168" height="168" alt="" loading="lazy"><h2 id="maps-name" data-t="maps.name">Zuniko – Maps</h2></div>
-        <p class="lead" data-t="maps.lead">Keep track of the places that matter to you: land, trees, hydrants, beehives or a trip.</p>
-        <ul class="facts">
-          <li data-t="maps.pins">Pins with photos, notes and a status</li>
-          <li data-t="maps.track">Record the path you walk</li>
-          <li data-t="maps.area">Outline a plot and see its area</li>
-          <li data-t="maps.offline">Works offline in the areas you save</li>
-        </ul>
+        <h3 data-t="book.title">Turn your walk into a memory book</h3>
+        <p class="lead" data-t="book.lead">With your photos, your words and the map of your route.</p>
+        <ol class="steps">
+          <li data-t="book.s1">Record your walk and take photos along the way.</li>
+          <li data-t="book.s2">Tap Stop, then tap “Memory book”.</li>
+          <li data-t="book.s3">Arrange the pages in your browser, then print the book or save it as a PDF.</li>
+        </ol>
+        <p class="note" data-t="book.iphone">On iPhone, for now: share the project as a web page and tick “Open as a memory book”.</p>
+      </div>
+      <div class="album">
+        <img class="book" src="img/album.webp" width="920" height="651" alt="A memory book open at two pages, with photos and stories from an evening walk in Sibiu" data-t-alt="book.alt" loading="lazy">
+        <span class="tap"><img src="img/album-stop.webp" width="480" height="547" alt="The screen after Stop: “Walk saved”, 1.02 km in 13 minutes, with the “Memory book” button" data-t-alt="book.tap" loading="lazy"></span>
+      </div>
+      <div class="get">
         <div class="stores">
           <a class="store play" data-app="maps" data-store="play" href="https://play.google.com/store/apps/details?id=ro.zuniko.maps"><span class="sr" data-t="maps.name">Zuniko – Maps</span> <small data-t="store.android">Android</small> <b>Google Play</b></a>
           <a class="store ios" data-app="maps" data-store="ios" href="https://apps.apple.com/app/id6841886863"><span class="sr" data-t="maps.name">Zuniko – Maps</span> <small data-t="store.iphone">iPhone</small> <b>App Store</b></a>
@@ -186,11 +193,19 @@
           </div>
         <p class="price"><span data-t="maps.price">Not a learning app. In English, about $2, paid once.</span></p>
       </div>
-      <ul class="phones" tabindex="0" aria-labelledby="maps-name">
+      <div class="maps-text">
+        <h3 data-t="maps.more">Your places, on your own map</h3>
+        <p class="lead" data-t="maps.lead">Keep track of what matters to you: land, trees, hydrants or beehives.</p>
+        <ul class="facts">
+          <li data-t="maps.pins">Pins with photos, notes and a status</li>
+          <li data-t="maps.area">Outline a plot and see its area</li>
+          <li data-t="maps.offline">Works offline in the areas you save</li>
+        </ul>
+      </div>
+      <ul class="phones" tabindex="0" aria-label="Your places, on your own map" data-t-aria-label="maps.more">
         <li><img src="img/harta-livada.webp" width="420" height="827" alt="An orchard outlined on the map, with pins for the rows of trees, the gate and the beehives" data-t-alt="maps.s1" loading="lazy"></li>
-        <li><img src="img/harta-traseu.webp" width="420" height="827" alt="A recorded mountain walk, with photos along the way" data-t-alt="maps.s2" loading="lazy"></li>
-        <li><img src="img/harta-pin.webp" width="420" height="827" alt="A pin’s card, with its photo and notes" data-t-alt="maps.s3" loading="lazy"></li>
-        <li><img src="img/harta-retea.webp" width="420" height="827" alt="A water and power network, with a pin for every valve, pole and hydrant" data-t-alt="maps.s4" loading="lazy"></li>
+        <li><img src="img/harta-pin.webp" width="420" height="827" alt="A pin’s card, with its photo and notes" data-t-alt="maps.s2" loading="lazy"></li>
+        <li><img src="img/harta-retea.webp" width="420" height="827" alt="A water and power network, with a pin for every valve, pole and hydrant" data-t-alt="maps.s3" loading="lazy"></li>
       </ul>
     </div>
   </section>
@@ -229,6 +244,7 @@
   <p class="legal"><span data-t="foot.privacy">Privacy policies</span>: <a href="../mateen-problems/privacy-policy.html" data-t="math.short">Math</a> <a href="../fizica-content/privacy-policy.html" data-t="physics.short">Physics</a> <a href="../chimie-content/privacy-policy.html" data-t="chemistry.short">Chemistry</a> <a href="../harti-content/privacy-policy.html">Maps</a> <a href="spark-climbers-privacy.html">Spark Climbers</a></p>
   <p class="legal"><span data-t="foot.tools">Our internal TikTok stats tool</span>: <a href="terms.html" data-t="foot.terms">Terms</a> <a href="privacy.html" data-t="foot.policy">Privacy</a></p>
   <p class="fine"><span data-t="foot.cookies">This page uses no cookies. Your language and your progress in the game stay in your browser.</span> <span data-t="foot.marks">Google Play is a trademark of Google LLC. App Store is a trademark of Apple Inc.</span></p>
+  <p class="legal"><span data-t="foot.map">Maps in the pictures</span>: <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap</a>, OpenMapTiles, OpenFreeMap</p>
 </footer>
 </body>
 </html>

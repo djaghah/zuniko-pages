@@ -136,7 +136,18 @@ a{color:inherit}
 .maps .who{margin-bottom:10px}
 .maps h2{color:#fff;font-size:2rem}
 .maps .lead,.maps .qrs p,.maps .price{color:#e3edff}
+.maps h3{font-size:1.75rem;color:var(--gold);text-wrap:balance}
 .maps .facts{font-weight:600;gap:8px}
+.steps{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:12px;counter-reset:pas;font-weight:600;max-width:34em}
+.steps li{counter-increment:pas;position:relative;padding-left:44px;min-height:30px;display:flex;align-items:center}
+.steps li::before{content:counter(pas);position:absolute;left:0;top:0;width:30px;height:30px;border-radius:50%;background:var(--gold);color:var(--night);font:800 1.1rem/31px Baloo,system-ui,sans-serif;text-align:center}
+.maps .note{margin-top:14px;color:#d3e0fb;max-width:38em}
+.album{position:relative;max-width:620px;margin:28px 0 30px;padding-bottom:min(46%,285px)}
+.album .book{width:100%;border-radius:4px 8px 8px 4px;box-shadow:0 1px 0 2px #e9e4d8,0 5px 0 3px #c9c3b4,0 22px 44px rgba(4,12,34,.55)}
+.tap{position:absolute;right:0;bottom:0;width:62%;border-radius:18px;box-shadow:0 0 0 5px #071b3d,0 16px 34px rgba(4,12,34,.6)}
+.tap img{width:100%;border-radius:18px}
+.tap::after{content:"";position:absolute;left:50%;top:53%;width:47%;height:18%;border:3px solid var(--gold);border-radius:12px}
+.maps-text{margin-top:38px}
 .maps .facts li::before{background:#fff;border-radius:50% 50% 50% 0;transform:rotate(-45deg);width:16px;height:16px;left:3px;top:3px;box-shadow:inset 0 0 0 5px #fff,inset 0 0 0 9px #0f4a9c}
 .maps .stores{grid-template-columns:minmax(0,1fr)}
 .maps .qrs{grid-template-columns:repeat(auto-fit,minmax(0,150px))}
@@ -208,16 +219,19 @@ footer a{display:inline-block;padding:12px 8px;font-weight:700;color:var(--gold)
   .facts{grid-template-columns:1fr 1fr;gap:14px 24px}
   .where{margin-top:8px}
   .maps{padding:60px 0 0}
-  .maps .in{display:grid;grid-template-columns:minmax(300px,1fr) 1.7fr;gap:52px;align-items:end}
-  .maps-text{padding-bottom:56px}
+  .maps .in{display:grid;grid-template-columns:minmax(300px,1fr) 1.7fr;grid-template-rows:auto 1fr;gap:0 52px;align-items:start}
+  .album{grid-column:2;grid-row:1/3;max-width:none;margin:8px 0 0;padding:0 0 180px}
+  .tap{right:36px;width:46%}
+  .tap::after{border-width:4px}
+  .maps h3{font-size:2.1rem}
+  .maps-text{margin-top:64px;padding-bottom:56px;align-self:end}
   .maps h2{font-size:2.5rem}
   .maps .facts{grid-template-columns:1fr}
   .maps .stores{max-width:290px}
-  .phones{margin:0;padding:0;overflow:visible;gap:14px;align-items:flex-end}
+  .phones{margin:64px 0 0;padding:0;overflow:visible;gap:14px;align-items:flex-end;align-self:end}
   .phones li{flex:1;min-width:0;height:300px}
-  .phones li:nth-child(2){display:none}
-  .phones li:nth-child(3){height:345px}
-  .phones li:nth-child(4){height:390px}
+  .phones li:nth-child(2){height:345px}
+  .phones li:nth-child(3){height:390px}
   .channels{padding:56px 0}
 }
 @media (prefers-reduced-motion:reduce){
