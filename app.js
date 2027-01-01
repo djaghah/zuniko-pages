@@ -50,7 +50,6 @@
     a.href = direct === "play" ? playUrl(a.dataset.app, src) : iosUrl(a.dataset.app, src); a.dataset.store = direct;
     var go = a.querySelector(".go"); go.removeAttribute("data-t"); go.textContent = direct === "play" ? "Google Play" : "App Store";
   });
-  if (iosEU) $(".store.ios small").forEach(function (e) { e.dataset.t = "store.iphone.eu"; });
   function say(l) {
     var t = T[l]; lang = l; h.lang = l; d.title = t["meta.title"];
     d.querySelector('meta[name="description"]').content = t["meta.desc"];
