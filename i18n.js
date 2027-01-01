@@ -160,7 +160,7 @@
       "maps.track": "Înregistrezi drumul pe care mergi",
       "maps.area": "Conturezi un teren și îi vezi suprafața",
       "maps.offline": "Merge și fără internet, în zonele salvate",
-      "maps.price": "Nu e o aplicație de învățat. E în engleză și costă cam 2 €, o singură plată.",
+      "maps.price": "Nu e o aplicație de învățat. E în engleză și costă 12,99 lei pe Google Play, o singură plată.",
       "maps.s1": "O livadă conturată pe hartă, cu pinuri la rândurile de pomi, la poartă și la stupi",
       "maps.s2": "O plimbare pe munte, înregistrată, cu poze pe traseu",
       "maps.s3": "Fișa unui pin, cu poza și notițele lui",
